@@ -1,6 +1,70 @@
 *{
     margin: 0;
 }
+
+body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+    .doctor-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      margin: 15px;
+      width: 40%;
+      margin-left: 25%;
+    }
+    .doctor-card img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+    .doctor-info {
+      
+    }
+    .doctor-info h2 {
+      margin: 5px 0;
+    }
+    .doctor-info h3 {
+      margin: 5px 0;
+      color: #28a745;
+    }
+    .doctor-info p {
+      font-size: 14px;
+      line-height: 1.5;
+      margin-bottom: 10px;
+    }
+    .doctor-info button {
+      width: 100%;
+      padding: 12px;
+      background: #28a745;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+    @media (min-width: 768px) {
+      .doctor-card {
+        flex-direction: row;
+        align-items: flex-start;
+        text-align: left;
+      }
+      .doctor-card img {
+        margin-right: 20px;
+        margin-bottom: 0;
+      }
+      .doctor-info {
+        flex: 1;
+      }
+    }
+  
 .main{
     
 }
